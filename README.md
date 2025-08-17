@@ -279,7 +279,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **⭐ Star this repo if you found it helpful! ⭐**
 
-Made with ❤️ by [Your Name](https://github.com/yourusername)
+Made with ❤️ by [Ayush Bhagwatkar](https://github.com/Ayush8905)
 
 [🔝 Back to Top](#-flowcraft---interactive-react-flow-board)
 
