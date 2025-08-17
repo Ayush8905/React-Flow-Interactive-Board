@@ -1,0 +1,18 @@
+[
+    {
+        "id": "1",
+        "type": "blockA",
+        "label": "Block A",
+        "description": "Source block - can connect to Block B",
+        "color": "#4CAF50",
+        "icon": "🟢"
+    },
+    {
+        "id": "2",
+        "type": "blockB",
+        "label": "Block B",
+        "description": "Target block - receives connections from Block A",
+        "color": "#2196F3",
+        "icon": "🔵"
+    }
+]
